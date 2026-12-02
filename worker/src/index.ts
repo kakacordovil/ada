@@ -128,6 +128,9 @@ export default {
       .trim();
     if (!answer) return json({ error: 'Resposta vazia do fornecedor de IA.' }, 502, headers);
 
+    // A IA sinaliza que os excertos não chegam: o cliente mostra "sem informação" e não lista fontes.
+    if (/^\s*SEM_INFORMACAO/i.test(answer)) return json({ noInfo: true }, 200, headers);
+
     return json({ answer: answer.slice(0, 2500) }, 200, headers);
   },
 };

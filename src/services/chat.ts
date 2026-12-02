@@ -44,7 +44,8 @@ export function buildPayload(
 }
 
 /** Envia a pergunta + excertos já recuperados ao Worker, que chama o Gemini. */
-export async function askWorker(payload: AskPayload, signal?: AbortSignal): Promise<string> {
+/** Devolve o texto da resposta, ou null se a IA concluiu que os excertos não chegam para responder. */
+export async function askWorker(payload: AskPayload, signal?: AbortSignal): Promise<string | null> {
   if (!CONFIG.workerUrl) throw new ChatError('Assistente de IA não configurado.', 'not-configured');
 
   let res: Response;
@@ -64,7 +65,8 @@ export async function askWorker(payload: AskPayload, signal?: AbortSignal): Prom
   if (res.status === 400 || res.status === 413) throw new ChatError('Pedido inválido.', 'bad-request');
   if (!res.ok) throw new ChatError('O serviço de IA não está disponível agora.', 'server');
 
-  const data = (await res.json()) as { answer?: unknown };
+  const data = (await res.json()) as { answer?: unknown; noInfo?: unknown };
+  if (data.noInfo === true) return null;
   if (typeof data.answer !== 'string' || !data.answer.trim()) {
     throw new ChatError('Resposta vazia do serviço de IA.', 'server');
   }

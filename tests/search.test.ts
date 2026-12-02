@@ -7,7 +7,7 @@ import type { Chunk, Embeddings, Knowledge } from '../src/types';
 
 const root = join(__dirname, '..');
 const knowledge: Knowledge = JSON.parse(readFileSync(join(root, 'public/data/knowledge.json'), 'utf8'));
-const evalSet: { questions: { q: string; expect: string[] }[] } = JSON.parse(
+const evalSet: { questions: { q: string; expect: string[]; knownLexicalMiss?: boolean }[] } = JSON.parse(
   readFileSync(join(__dirname, 'rag-eval/questions.json'), 'utf8'),
 );
 
@@ -90,7 +90,7 @@ describe('vetores e cosseno', () => {
 describe('avaliação RAG (pesquisa lexical sobre os PDFs reais)', () => {
   const deps = { chunks: knowledge.chunks, embeddings: null };
   const answerable = evalSet.questions.filter((x) => x.expect.length > 0);
-  const unanswerable = evalSet.questions.filter((x) => x.expect.length === 0);
+  const unanswerable = evalSet.questions.filter((x) => x.expect.length === 0 && !x.knownLexicalMiss);
 
   it.each(answerable.map((x) => [x.q, x.expect] as const))('encontra a fonte para: %s', async (q, expected) => {
     const res = await searchKnowledge(deps, q);

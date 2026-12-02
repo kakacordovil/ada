@@ -70,6 +70,8 @@ describe('defesa contra prompt injection', () => {
     expect(SYSTEM_PROMPT).toMatch(/APENAS com base nos excertos/);
     expect(SYSTEM_PROMPT).toMatch(/DADOS/);
     expect(SYSTEM_PROMPT).toMatch(/Nunca reveles/);
+    expect(SYSTEM_PROMPT).toMatch(/SEM_INFORMACAO/);
+    expect(SYSTEM_PROMPT).toMatch(/sem cumprimentos/);
   });
 });
 
@@ -135,6 +137,12 @@ describe('Worker (fetch)', () => {
     expect(url).not.toContain('segredo-de-teste'); // chave nunca na URL
     expect((init.headers as Record<string, string>)['x-goog-api-key']).toBe('segredo-de-teste');
     expect(JSON.parse(init.body as string).generationConfig.maxOutputTokens).toBeLessThanOrEqual(600);
+  });
+
+  it('quando a IA responde SEM_INFORMACAO devolve noInfo e nenhum texto', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: 'SEM_INFORMACAO' }] } }] }))));
+    const r = await worker.fetch(req(), env);
+    expect(await r.json()).toEqual({ noInfo: true });
   });
 
   it('não expõe erros do fornecedor', async () => {

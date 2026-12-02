@@ -25,8 +25,9 @@ function lexical(deps: SearchDeps, query: string): SearchResult {
   const threshold = deps.lexicalThreshold ?? CONFIG.search.lexicalThreshold;
   const { hits, matchedTerms, queryTerms } = searchBm25(index, query, topK);
 
-  // Perguntas com vários termos exigem que mais de um coincida: evita falsos positivos por uma palavra comum.
-  const needed = queryTerms.length >= 3 ? 2 : CONFIG.search.minLexicalHits;
+  // Perguntas com 2+ termos exigem que pelo menos 2 coincidam: uma só palavra em comum
+  // (ex.: "excel" em "exportar um excel") não prova que o material responde à pergunta.
+  const needed = queryTerms.length >= 2 ? 2 : CONFIG.search.minLexicalHits;
   const good = hits.filter((h, i) => h.score >= threshold && matchedTerms[i] >= needed);
   return { hits: good, mode: 'lexical', relevant: good.length > 0 };
 }

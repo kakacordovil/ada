@@ -38,6 +38,8 @@ export function useChat() {
   const data = useRef<{ chunks: Chunk[]; embeddings: Embeddings | null } | null>(null);
   const abort = useRef<AbortController | null>(null);
   const lastQuestion = useRef('');
+  // Respostas repetidas na mesma sessão não voltam a chamar a IA (mais rápido e poupa quota).
+  const cache = useRef(new Map<string, string>());
 
   useEffect(() => {
     let alive = true;
@@ -99,6 +101,13 @@ export function useChat() {
 
         const sources = result.hits.map((h) => toSource(h.chunk));
 
+        const cacheKey = `${level}|${instruction ?? ''}|${searchText.toLowerCase()}`;
+        const cached = cache.current.get(cacheKey);
+        if (cached) {
+          push({ role: 'assistant', text: cached, sources, kind: 'ai' });
+          return;
+        }
+
         if (CONFIG.workerUrl && consent.ai) {
           const history = messages
             .filter((m) => m.kind !== 'error' && m.kind !== 'no-info')
@@ -109,6 +118,12 @@ export function useChat() {
               buildPayload(question.slice(0, CONFIG.limits.maxQuestionChars + 120), level, result.hits, history),
               abort.current.signal,
             );
+            if (answer === null) {
+              // A IA disse que os excertos não respondem: não mostrar fontes enganadoras.
+              push({ role: 'assistant', text: NO_INFO_MESSAGE, kind: 'no-info' });
+              return;
+            }
+            cache.current.set(cacheKey, answer);
             push({ role: 'assistant', text: answer, sources, kind: 'ai' });
             return;
           } catch (e) {
