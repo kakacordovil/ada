@@ -1,0 +1,32 @@
+{
+  "_comment": "Metadados dos módulos. 'match' é uma expressão regular aplicada ao nome do ficheiro PDF. Para adicionar um novo módulo, acrescente uma entrada aqui (ou deixe sem entrada: o ingest cria uma por omissão).",
+  "modules": [
+    {
+      "match": "CD_A_1",
+      "id": "cd-a-1",
+      "code": "CD_A_1",
+      "title": "Proficiência Digital Avançada — Pesquisa, fontes e gestão de informação",
+      "short": "Pesquisa, fontes e gestão de informação",
+      "category": "Internet e navegação",
+      "hours": 25
+    },
+    {
+      "match": "CD_A_2",
+      "id": "cd-a-2",
+      "code": "CD_A_2",
+      "title": "Ambiente digital inclusivo, colaborativo e seguro",
+      "short": "Colaboração, acessibilidade, identidade e privacidade",
+      "category": "Cidadania digital",
+      "hours": 25
+    },
+    {
+      "match": "CD_A_3",
+      "id": "cd-a-3",
+      "code": "CD_A_3",
+      "title": "Das contas da casa ao site e ao currículo em vídeo",
+      "short": "Folha de cálculo, imagem e direitos de autor",
+      "category": "Ferramentas de produtividade",
+      "hours": 50
+    }
+  ]
+}

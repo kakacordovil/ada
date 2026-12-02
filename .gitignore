@@ -1,0 +1,24 @@
+node_modules/
+dist/
+
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+.wrangler/
+*.log
+
+.DS_Store
+
+# PDFs originais: só entram no repositório com autorização expressa dos autores.
+documents/*
+documents/*.pdf
+documents/**/*.pdf
+!documents/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/

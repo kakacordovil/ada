@@ -1,0 +1,235 @@
+@import 'tailwindcss';
+
+/*
+ * Identidade visual ADA
+ * Paleta: #1E3A5F (azul), #0F766E (verde-azulado), #F4C95D (dourado), #F8FAFC (fundo claro), #1E293B (texto/escuro)
+ * Os pares texto/fundo abaixo cumprem contraste WCAG AA (4.5:1 texto, 3:1 componentes).
+ */
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --fg: #1e293b;
+  --muted: #475569;
+  --border: #cbd5e1;
+  --brand: #1e3a5f;
+  --brand-fg: #ffffff;
+  --accent: #0f766e;
+  --accent-fg: #ffffff;
+  --highlight: #f4c95d;
+  --highlight-fg: #1e293b;
+  --link: #1e3a5f;
+  --danger: #b91c1c;
+  --focus: #0f766e;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-2: #273449;
+  --fg: #f1f5f9;
+  --muted: #cbd5e1;
+  --border: #475569;
+  --brand: #f4c95d;
+  --brand-fg: #1e293b;
+  --accent: #2dd4bf;
+  --accent-fg: #0f172a;
+  --highlight: #f4c95d;
+  --highlight-fg: #1e293b;
+  --link: #9cc3ff;
+  --danger: #fca5a5;
+  --focus: #f4c95d;
+  color-scheme: dark;
+}
+
+/* Alto contraste: preto/branco puro com realce amarelo, bordas fortes. */
+:root[data-contrast='high'] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #ffffff;
+  --fg: #000000;
+  --muted: #000000;
+  --border: #000000;
+  --brand: #000000;
+  --brand-fg: #ffffff;
+  --accent: #000000;
+  --accent-fg: #ffffff;
+  --link: #0000cc;
+  --danger: #8a0000;
+  --focus: #b45309;
+}
+:root[data-theme='dark'][data-contrast='high'] {
+  --bg: #000000;
+  --surface: #000000;
+  --surface-2: #000000;
+  --fg: #ffffff;
+  --muted: #ffffff;
+  --border: #ffffff;
+  --brand: #ffff00;
+  --brand-fg: #000000;
+  --accent: #ffff00;
+  --accent-fg: #000000;
+  --link: #8ab4ff;
+  --danger: #ff9a9a;
+  --focus: #ffff00;
+}
+
+@theme inline {
+  --font-sans: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface-2);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--border);
+  --color-brand: var(--brand);
+  --color-brandfg: var(--brand-fg);
+  --color-accent: var(--accent);
+  --color-accentfg: var(--accent-fg);
+  --color-highlight: var(--highlight);
+  --color-highlightfg: var(--highlight-fg);
+  --color-link: var(--link);
+  --color-danger: var(--danger);
+}
+
+html {
+  font-family: var(--font-sans);
+  /* O tamanho é definido por JS (font-size em %), por isso rem escala todo o texto. */
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  line-height: 1.65;
+  min-height: 100dvh;
+}
+
+/* Foco sempre visível (WCAG 2.4.7 / 2.4.11) */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Em @layer base para que as classes utilitárias (text-brandfg, no-underline…) tenham prioridade. */
+@layer base {
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+/* Alvos táteis ≥ 44px (WCAG 2.5.8) */
+button,
+[role='button'],
+select,
+input[type='checkbox'] + label {
+  min-height: 44px;
+}
+
+:root[data-contrast='high'] * {
+  border-color: var(--border);
+}
+:root[data-contrast='high'] .card {
+  border-width: 2px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  border: 2px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.15s, transform 0.15s;
+}
+.btn-primary {
+  background: var(--brand);
+  color: var(--brand-fg);
+}
+.btn-accent {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--fg);
+  border-color: var(--border);
+}
+.btn:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--highlight);
+  color: var(--highlight-fg);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 700;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.sr-only-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Movimento reduzido: preferência do sistema OU definição da ADA */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+:root[data-motion='reduce'] *,
+:root[data-motion='reduce'] *::before,
+:root[data-motion='reduce'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@keyframes ada-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.25;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+.typing-dot {
+  animation: ada-dot 1.2s infinite;
+}

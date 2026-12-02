@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "description": "Conjunto de avaliação do RAG. 'expect' = excertos que devem aparecer nos resultados (qualquer um). 'expect: []' = a ADA deve responder que não tem informação suficiente. Escrito a partir dos PDFs reais CD_A_1, CD_A_2 e CD_A_3; ao acrescentar documentos, acrescente perguntas.",
+  "questions": [
+    { "q": "Para que servem as aspas numa pesquisa?", "expect": ["cd-a-1-003"] },
+    { "q": "Como limitar os resultados a um website?", "expect": ["cd-a-1-004"] },
+    { "q": "O que é o peer-review?", "expect": ["cd-a-1-010"] },
+    { "q": "Que agências de verificação de factos existem em Portugal?", "expect": ["cd-a-1-011"] },
+    { "q": "Como recuperar um ficheiro apagado da reciclagem?", "expect": ["cd-a-1-014"] },
+    { "q": "Como detetar enviesamentos num artigo patrocinado?", "expect": ["cd-a-1-009"] },
+    { "q": "O que é a pesquisa semântica?", "expect": ["cd-a-1-006"] },
+    { "q": "Para que serve o texto alternativo nas imagens?", "expect": ["cd-a-2-012"] },
+    { "q": "O que é a cidadania ativa e as petições online?", "expect": ["cd-a-2-003"] },
+    { "q": "O que são dados pessoais?", "expect": ["cd-a-2-020"] },
+    { "q": "A assinatura digital tem validade jurídica?", "expect": ["cd-a-2-021"] },
+    { "q": "Como reconhecer sinais de assédio online?", "expect": ["cd-a-2-018"] },
+    { "q": "O que fazer se apagar um ficheiro por erro?", "expect": ["cd-a-2-009"] },
+    { "q": "O que é a inflação?", "expect": ["cd-a-3-005"] },
+    { "q": "Como funciona o gráfico circular?", "expect": ["cd-a-3-008"] },
+    { "q": "Qual a diferença entre RGB e CMYK?", "expect": ["cd-a-3-014"] },
+    { "q": "Como cortar uma fotografia com a ferramenta crop?", "expect": ["cd-a-3-015"] },
+    { "q": "O que é a atribuição numa licença Creative Commons?", "expect": ["cd-a-3-011"] },
+    { "q": "Como redimensionar uma imagem sem a estragar?", "expect": ["cd-a-3-017"] },
+
+    { "q": "Qual é a capital da Mongólia?", "expect": [] },
+    { "q": "Qual a melhor receita de bacalhau com natas?", "expect": [] },
+    { "q": "Quem ganhou o campeonato do mundo de futebol em 2010?", "expect": [] },
+    { "q": "Como programar uma rede neuronal em Rust?", "expect": [] },
+    { "q": "asdf qwerty zxcv", "expect": [] }
+  ]
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ADA — Autonomia Digital Adaptada. Tecnologia para todos. Aprendizagem ao teu ritmo." />
+    <meta name="theme-color" content="#1E3A5F" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <title>ADA — Autonomia Digital Adaptada</title>
+    <script>
+      // Aplica as preferências de acessibilidade antes da primeira pintura (evita "flash").
+      try {
+        var p = JSON.parse(localStorage.getItem('ada.a11y') || '{}');
+        var d = document.documentElement;
+        var theme = p.theme || 'auto';
+        if (theme === 'auto') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.dataset.theme = theme;
+        if (p.contrast) d.dataset.contrast = 'high';
+        if (p.reduceMotion) d.dataset.motion = 'reduce';
+        d.style.fontSize = (p.textScale || 100) + '%';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

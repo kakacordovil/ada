@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "modules": [
+  {
+   "id": "01-introducao-autonomia-digital",
+   "code": "01-introducao-autonomia-digital",
+   "title": "01-introducao-autonomia-digital",
+   "short": "01-introducao-autonomia-digital",
+   "category": "Sem categoria",
+   "hours": null,
+   "pages": 3
+  },
+  {
+   "id": "02-seguranca-digital",
+   "code": "02-seguranca-digital",
+   "title": "02-seguranca-digital",
+   "short": "02-seguranca-digital",
+   "category": "Sem categoria",
+   "hours": null,
+   "pages": 3
+  },
+  {
+   "id": "03-internet",
+   "code": "03-internet",
+   "title": "03-internet",
+   "short": "03-internet",
+   "category": "Sem categoria",
+   "hours": null,
+   "pages": 3
+  },
+  {
+   "id": "04-cidadania-digital",
+   "code": "04-cidadania-digital",
+   "title": "04-cidadania-digital",
+   "short": "04-cidadania-digital",
+   "category": "Sem categoria",
+   "hours": null,
+   "pages": 3
+  },
+  {
+   "id": "cd-a-1",
+   "code": "CD_A_1",
+   "title": "Proficiência Digital Avançada — Pesquisa, fontes e gestão de informação",
+   "short": "Pesquisa, fontes e gestão de informação",
+   "category": "Internet e navegação",
+   "hours": 25,
+   "pages": 64
+  },
+  {
+   "id": "cd-a-2",
+   "code": "CD_A_2",
+   "title": "Ambiente digital inclusivo, colaborativo e seguro",
+   "short": "Colaboração, acessibilidade, identidade e privacidade",
+   "category": "Cidadania digital",
+   "hours": 25,
+   "pages": 83
+  },
+  {
+   "id": "cd-a-3",
+   "code": "CD_A_3",
+   "title": "Das contas da casa ao site e ao currículo em vídeo",
+   "short": "Folha de cálculo, imagem e direitos de autor",
+   "category": "Ferramentas de produtividade",
+   "hours": 50,
+   "pages": 40
+  }
+ ]
+}
