@@ -7,11 +7,6 @@ dist/
 .dev.vars
 .dev.vars.*
 
-.wrangler/
-*.log
-
-.DS_Store
-
 # PDFs originais: só entram no repositório com autorização expressa dos autores.
 documents/*
 documents/*.pdf
@@ -22,3 +17,9 @@ documents/**/*.pdf
 __pycache__/
 *.pyc
 .venv/
+
+.wrangler/
+*.log
+
+.DS_Store
+
