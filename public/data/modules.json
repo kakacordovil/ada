@@ -38,6 +38,24 @@
    "pages": 3
   },
   {
+   "id": "05-ada-seguranca-facilidade-autonomia",
+   "code": "05-ada-seguranca-facilidade-autonomia",
+   "title": "05-ada-seguranca-facilidade-autonomia",
+   "short": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria",
+   "hours": null,
+   "pages": 9
+  },
+  {
+   "id": "06-ada-ferramentas-escritorio",
+   "code": "06-ada-ferramentas-escritorio",
+   "title": "06-ada-ferramentas-escritorio",
+   "short": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria",
+   "hours": null,
+   "pages": 7
+  },
+  {
    "id": "cd-a-1",
    "code": "CD_A_1",
    "title": "Proficiência Digital Avançada — Pesquisa, fontes e gestão de informação",

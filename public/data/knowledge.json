@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-30T18:11:52+00:00",
+ "generated": "2026-12-02T18:47:46+00:00",
  "docs": [
   {
    "id": "01-introducao-autonomia-digital",
@@ -29,6 +29,20 @@
    "sha256": "abc42c665d8833545b6b6edaeefb7124fd99eee9771bf3e8d15cb2c07364298d",
    "pages": 3,
    "chunks": 6
+  },
+  {
+   "id": "05-ada-seguranca-facilidade-autonomia",
+   "file": "05-ada-seguranca-facilidade-autonomia.pdf",
+   "sha256": "c9ab19c9a7bcaabda5f4dc4cc0d006b60cba903b6985ac8ecd102b6631b6aaf1",
+   "pages": 9,
+   "chunks": 13
+  },
+  {
+   "id": "06-ada-ferramentas-escritorio",
+   "file": "06-ada-ferramentas-escritorio.pdf",
+   "sha256": "f1eb5146fe943d1b59cc0c785760eafefc91e123b858b9d2215086c311d4a174",
+   "pages": 7,
+   "chunks": 14
   },
   {
    "id": "cd-a-1",
@@ -304,6 +318,303 @@
    "id": "04-cidadania-digital-006",
    "hash": "017b50fce3ab",
    "module_title": "04-cidadania-digital",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 1,
+   "page_end": 1,
+   "text": "ADA | Base de conhecimento 1\nADA  AUTONOMIA DIGITAL ADAPTADA\nSegurança, facilidade e autonomia\ndigital\nMódulo 05 | Portugal | Versão 1.0 | 2 de dezembro de 2026. Conteúdo educativo para recuperação\nde informação (RAG). Exemplos ilustrativos e recomendações práticas ADA; referências oficiais\nidentificadas por códigos S1–S11. 01 | Reconhecer burlas online\nO que é uma burla digital? É uma tentativa de enganar alguém através de tecnologias digitais para obter dinheiro, acesso a\ncontas ou informações privadas. Pode acontecer por email (phishing), SMS (smishing), chamada\ntelefónica (vishing) ou mensagens em aplicações. [S1]\nComo reconhecer uma mensagem suspeita? Desconfie de pedidos inesperados, pressão para agir depressa, ameaças de bloqueio, prémios ou\npedidos de dados. Uma mensagem bem escrita ou com logótipo conhecido também pode ser falsa.",
+   "id": "05-ada-seguranca-facilidade-autonomia-001",
+   "hash": "0ab9399b3820",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 1,
+   "page_end": 1,
+   "text": "[S1]\nExemplo: mensagem de uma encomenda\nRecebe uma SMS a pedir uma pequena taxa para entregar uma encomenda. Não abra a ligação. Entre no site ou aplicação oficial da transportadora por iniciativa própria e consulte a encomenda. Exemplo: familiar com número novo\nUma mensagem diz que é o seu filho e precisa de dinheiro. Ligue para o número que já conhecia ou\nconfirme com outro familiar antes de transferir. Uma voz ou fotografia convincente não prova a\nidentidade; pode ser manipulada. [S11]\nRegra prática ADA: parar, verificar, decidir\nPare antes de clicar. Verifique o pedido através de um contacto independente. Só avance se\ncompreender a operação e confirmar a sua legitimidade. Se tiver dúvidas, peça apoio.",
+   "id": "05-ada-seguranca-facilidade-autonomia-002",
+   "hash": "c8ab69d1eee1",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 2,
+   "page_end": 2,
+   "text": "ADA | Base de conhecimento 2\nADA  AUTONOMIA DIGITAL ADAPTADA\n02 | Proteger contas e dados pessoais\nComo criar uma palavra-passe segura?\nPrefira uma frase longa, com pelo menos 12 caracteres, sem nomes ou datas pessoais. Não\nreutilize a mesma palavra-passe em diferentes serviços. Um gestor de palavras-passe pode ajudar.\n[S2]\nO que é autenticação em dois passos?\nÉ uma proteção adicional: além da palavra-passe, o serviço pede outra confirmação, como um\ncódigo temporário. Ative-a quando disponível. Nunca entregue esse código a alguém por chamada,\nmensagem ou chat. [S2]\nQue dados devo proteger?\nNão envie a desconhecidos palavras-passe, PIN, códigos temporários, fotografias de documentos,\ndados completos do cartão bancário ou informações de saúde. Partilhe apenas o necessário\natravés de um canal legítimo.\nComo recuperar uma conta?\nAbra diretamente o site ou aplicação oficial, escolha a opção de recuperação de acesso e siga os\npassos apresentados. Se suspeitar de roubo da conta, use um dispositivo de confiança e contacte o\nserviço.",
+   "id": "05-ada-seguranca-facilidade-autonomia-003",
+   "hash": "670a2e465e74",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 3,
+   "page_end": 3,
+   "text": "ADA | Base de conhecimento 3\nADA  AUTONOMIA DIGITAL ADAPTADA\n03 | Pagamentos e banca digital\nComo utilizar o MB WAY com segurança?\nAssocie apenas o seu próprio número de telemóvel. Leia o que está a autorizar e mantenha\nprivados os códigos de acesso. Um pedido de dinheiro, quando aceite, pode retirar dinheiro da sua\nconta. [S4]\nExemplo: venda de um artigo usado\nUm comprador pede que vá ao Multibanco ou que lhe envie um código para receber dinheiro. Não\nsiga as instruções. Confirme o procedimento na aplicação oficial ou com o banco.\nComo verificar um pagamento?\nAntes de confirmar, confira o destinatário, o montante e o tipo de operação. Para saber se recebeu\ndinheiro, consulte os movimentos na sua própria conta; uma imagem de comprovativo não basta.\nE se encontrar uma oportunidade de investimento?\nDesconfie de promessas de ganhos elevados ou garantidos e de pressão para transferir dinheiro.\nVerifique se a entidade está autorizada junto do regulador competente. [S5]",
+   "id": "05-ada-seguranca-facilidade-autonomia-004",
+   "hash": "100b11897f26",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 4,
+   "page_end": 4,
+   "text": "ADA | Base de conhecimento 4\nADA  AUTONOMIA DIGITAL ADAPTADA\n04 | O que fazer depois de uma burla\nCliquei numa ligação suspeita. E agora?\nFeche a página e não introduza mais dados. Se descarregou algo, não o abra. Se instalou uma\naplicação suspeita ou concedeu acesso remoto, desligue a ligação à internet desse aparelho e\nprocure apoio técnico através de outro dispositivo.\nPartilhei dados bancários ou perdi dinheiro.\nContacte imediatamente o banco através de um número oficial. Solicite medidas para proteger a\nconta e pergunte como contestar operações. Apresente denúncia à PSP, GNR, PJ ou Ministério\nPúblico. A recuperação do dinheiro não é garantida. [S5]\nComo guardar provas?\nConserve mensagens, datas, números de telefone, comprovativos e capturas de ecrã, sem voltar a\nabrir ligações perigosas. Não publique estes elementos se contiverem dados pessoais.\nOnde procurar apoio em Portugal?\nPode comunicar incidentes ao CERT.PT através do site do CNCS. A Linha Internet Segura presta\nesclarecimentos e apoio: 800 21 90 90 ou linhainternetsegura@apav.pt. O reporte técnico não\nsubstitui uma denúncia criminal. [S8, S9]",
+   "id": "05-ada-seguranca-facilidade-autonomia-005",
+   "hash": "34d5da21d99d",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 5,
+   "page_end": 5,
+   "text": "ADA | Base de conhecimento 5\nADA  AUTONOMIA DIGITAL ADAPTADA\n05 | Utilizar o telemóvel com facilidade\nComo aumentar o tamanho das letras? Abra as Definições e procure por tamanho do texto, tamanho da letra ou acessibilidade. Ajuste até\nconseguir ler confortavelmente. Os nomes variam conforme o aparelho. Como instalar uma aplicação? Abra a loja oficial de aplicações do seu aparelho. Procure o nome, confirme quem a publicou e leia\nas permissões antes de instalar. Não instale aplicações enviadas por desconhecidos. [S3]\nComo atualizar e proteger o telemóvel? Nas Definições, procure atualização de software. Ative o bloqueio do ecrã e mantenha as\naplicações atualizadas. Fora de casa, prefira dados móveis para operações sensíveis em vez de\nredes Wi-Fi públicas. [S3]\nComo enviar uma fotografia?",
+   "id": "05-ada-seguranca-facilidade-autonomia-006",
+   "hash": "d103254732cc",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 5,
+   "page_end": 5,
+   "text": "Abra a aplicação de mensagens, selecione o contacto certo, procure o símbolo de anexo ou\nfotografia, escolha a imagem e confirme antes de enviar. Não envie documentos privados sem\nverificar o destinatário. Como aprender sem pressa? Pratique uma tarefa de cada vez. Repita os passos e anote apenas instruções, nunca códigos\nsecretos. Se um botão tiver outro nome, procure uma opção semelhante ou peça orientação.",
+   "id": "05-ada-seguranca-facilidade-autonomia-007",
+   "hash": "47c0005fd97a",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 6,
+   "page_end": 6,
+   "text": "ADA | Base de conhecimento 6\nADA  AUTONOMIA DIGITAL ADAPTADA\n06 | Navegar e comunicar com autonomia\nComo abrir um site oficial?\nAbra o navegador, toque na barra de endereços e escreva o endereço conhecido. Confira o\ndomínio completo. Um cadeado ou HTTPS protege a ligação, mas não garante que o site seja\nhonesto.\nComo enviar um email?\nAbra o serviço de email, escolha escrever nova mensagem, introduza o endereço do destinatário,\nescreva o assunto e a mensagem. Confira tudo antes de enviar. Se anexar um documento,\nconfirme que escolheu o ficheiro correto.\nComo fazer uma videochamada?\nAbra a aplicação de comunicação que utiliza, escolha um contacto conhecido e procure o botão de\nvídeo. Pode desligar o microfone ou a câmara durante a chamada e terminar quando desejar.\nComo reconhecer notícias falsas?\nVerifique quem publicou a informação, a data e se outras fontes credíveis confirmam a notícia. Evite\nencaminhar mensagens alarmantes sem confirmação. Reveja as opções de privacidade das redes\nsociais. [S10]",
+   "id": "05-ada-seguranca-facilidade-autonomia-008",
+   "hash": "47dd8515b0d4",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 7,
+   "page_end": 7,
+   "text": "ADA | Base de conhecimento 7\nADA  AUTONOMIA DIGITAL ADAPTADA\n07 | Serviços públicos digitais em Portugal\nO que é a Chave Móvel Digital (CMD)?\nÉ um meio de identificação eletrónica que permite entrar em serviços e assinar documentos. A\nativação é gratuita. Os procedimentos dependem do documento de identificação; consulte gov.pt ou\num balcão oficial. [S6]\nComo entrar num serviço com CMD?\nInicie o acesso no portal oficial, escolha CMD, confirme os dados solicitados e introduza o PIN e a\nconfirmação de segurança no próprio serviço. Não confirme pedidos de acesso que não iniciou. [S7]\nOnde começar?\nAceda a https://www.gov.pt/ para procurar serviços públicos. Para assuntos fiscais, procure o Portal\ndas Finanças; para prestações sociais, Segurança Social Direta; para serviços de saúde, procure\nos canais oficiais do SNS.\nPosso pedir ajuda presencial?\nSim. Pode procurar um Espaço Cidadão ou o atendimento oficial do serviço. Uma pessoa de\nconfiança pode orientar os passos, mas deve preservar a sua privacidade e o seu controlo sobre\ndecisões e códigos.",
+   "id": "05-ada-seguranca-facilidade-autonomia-009",
+   "hash": "54ba2bbd98a2",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 8,
+   "page_end": 8,
+   "text": "ADA | Base de conhecimento 8\nADA  AUTONOMIA DIGITAL ADAPTADA\n08 | Orientações editoriais para o assistente ADA\nComo responder a uma pessoa com pouca experiência digital? Usar frases curtas, explicar um passo de cada vez e perguntar qual é o aparelho quando isso\nmudar as instruções. Não presumir conhecimentos técnicos nem infantilizar a pessoa. O ADA pode confirmar que uma mensagem é segura? Não deve garantir a legitimidade de uma mensagem com base apenas no seu texto ou imagem. Deve indicar sinais de risco e sugerir confirmação independente junto da entidade oficial. O ADA pode pedir dados pessoais? Nunca solicitar palavras-passe, PIN, códigos de confirmação ou dados bancários completos. Pedir\nque a pessoa oculte dados identificativos antes de partilhar capturas de ecrã. Como agir perante um incidente?",
+   "id": "05-ada-seguranca-facilidade-autonomia-010",
+   "hash": "eca1fa5a674c",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 8,
+   "page_end": 8,
+   "text": "Dar prioridade à proteção imediata da conta ou dispositivo e orientar para o banco, serviço afetado\nou autoridades. Não prometer recuperar dinheiro nem executar ações externas. Como lidar com informação desatualizada? Indicar que interfaces, contactos e procedimentos podem mudar. Encaminhar para a fonte oficial\nquando não houver informação suficiente. Estas orientações são recomendações editoriais ADA,\nnão instruções oficiais das entidades citadas.",
+   "id": "05-ada-seguranca-facilidade-autonomia-011",
+   "hash": "371e195d7683",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 9,
+   "page_end": 9,
+   "text": "ADA | Base de conhecimento 9\nReferências oficiais\nConsultadas em 2 de dezembro de 2026. O conteúdo é uma adaptação educativa, não uma\nreprodução integral das fontes.",
+   "id": "05-ada-seguranca-facilidade-autonomia-012",
+   "hash": "497b6c56eeb9",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "05-ada-seguranca-facilidade-autonomia",
+   "section": "Introdução",
+   "page_start": 9,
+   "page_end": 9,
+   "text": "S1 — CNCS — Phishing, smishing e vishing\nhttps://www.cncs.gov.pt/pt/boas-praticas-contra-o-phishing-o-smishing-e-o-vishing/\nS2 — CNCS — Palavras-passe\nhttps://www.cncs.gov.pt/pt/boas-praticas-passwords/\nS3 — CNCS — Smartphones\nhttps://www.cncs.gov.pt/pt/boas-praticas-para-smartphones/\nS4 — Banco de Portugal — Cuidados nos canais digitais\nhttps://clientebancario.bportugal.pt/pt-pt/cuidados-ter-na-utilizacao-de-canais-digitais\nS5 — Banco de Portugal — Perguntas frequentes\nhttps://clientebancario.bportugal.pt/pt-pt/perguntas-frequentes?x=2\nS6 — gov.pt — Ativar a Chave Móvel Digital\nhttps://www.gov.pt/servicos/ativar-a-chave-movel-digital\nS7 — Autenticação.gov — Autenticação CMD\nhttps://www.autenticacao.gov.pt/web/guest/chave-movel-digital/autenticacao\nS8 — CNCS — Reportar um incidente\nhttps://www.cncs.gov.pt/pt/sofri-um-incidente-como-reportar-de-forma-voluntaria/\nS9 — Internet Segura — Linha de apoio\nhttps://www.internetsegura.pt/lis/sobre-a-lis\nS10 — CNCS — Redes sociais\nhttps://www.cncs.gov.pt/pt/boas-praticas-nas-redes-sociais/\nS11 — Banco de Portugal — Fraudes online e IA\nhttps://clientebancario.bportugal.pt/pt-pt/noticias/autoridades-europeias-de-supervisao-explicam-como-prevenir-fraudes-o\nnline",
+   "id": "05-ada-seguranca-facilidade-autonomia-013",
+   "hash": "94236f647c27",
+   "module_title": "05-ada-seguranca-facilidade-autonomia",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 1,
+   "page_end": 1,
+   "text": "ADA | Base de conhecimento 06 1\n01 | Ferramentas de escritório e literacia digital\nADA  Base de conhecimento 06  Nível inicial  Português de Portugal\nEste guia ensina a criar, editar, guardar, copiar, duplicar, eliminar, recuperar, partilhar e exportar\nficheiros. Os nomes dos botões podem variar conforme a versão, o idioma e o dispositivo. Os\ncaminhos indicados são exemplos habituais, não garantias de que todos os ecrãs sejam iguais. Qual ferramenta devo escolher? Microsoft Word ou Google Docs (Documentos): cartas, currículos e relatórios. Microsoft Excel ou\nGoogle Sheets (Folhas de cálculo): listas, despesas e contas. Microsoft PowerPoint ou Google\nSlides (Apresentações): diapositivos para reuniões e aulas. Onde ficam os ficheiros? No computador, use o Explorador de Ficheiros (Windows) ou Finder (Mac). Na internet, use\nOneDrive ou Google Drive.",
+   "id": "06-ada-ferramentas-escritorio-001",
+   "hash": "9dd145418bb2",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 1,
+   "page_end": 1,
+   "text": "No telemóvel, procure Ficheiros, Files ou a aplicação de\narmazenamento. Uma pasta organiza ficheiros; não é um documento. Formatos mais comuns\nDOCX: documento Word. XLSX: folha Excel. PPTX: apresentação PowerPoint. PDF: documento\npara leitura e impressão. CSV: dados em tabela, normalmente sem formatação nem várias folhas. TXT: texto simples. ZIP: conjunto de ficheiros comprimidos. Como abrir um ficheiro? No computador, faça duplo clique no nome. No telemóvel, toque uma vez. Se não abrir, escolha\numa aplicação compatível. Não abra anexos inesperados de remetentes desconhecidos.",
+   "id": "06-ada-ferramentas-escritorio-002",
+   "hash": "83db432fef98",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 2,
+   "page_end": 2,
+   "text": "ADA | Base de conhecimento 06 2\n02 | Microsoft Word, Excel e PowerPoint\nCriar um documento no Word\nAbra o Word > Novo > Documento em branco. Escreva o texto. Use Base ou Página Inicial para\nmudar o tamanho das letras, aplicar negrito e alinhar parágrafos. Para inserir uma imagem, escolha\nInserir > Imagens. Criar uma folha no Excel\nAbra Excel > Novo > Livro em branco. Cada quadrado é uma célula. As colunas têm letras e as\nlinhas têm números. Escreva Despesa em A1, Valor em B1, Água em A2 e 20 em B2. Para somar\nvalores de B2 a B5, escreva =SOMA(B2:B5) numa célula vazia. Em inglês, a função é SUM. Criar uma apresentação no PowerPoint\nAbra PowerPoint > Novo > Apresentação em branco. Escreva um título. Em Base, escolha Novo\nDiapositivo. Use Inserir para imagens e caixas de texto. Escolha Apresentação de Diapositivos para\nmostrar o trabalho.",
+   "id": "06-ada-ferramentas-escritorio-003",
+   "hash": "1bfe9ffd22b1",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 2,
+   "page_end": 2,
+   "text": "Guardar e atualizar ficheiros Microsoft\nEscolha Ficheiro > Guardar ou Guardar como. Selecione uma pasta, dê um nome e confirme. Para\natualizar, abra o ficheiro existente, altere o conteúdo e guarde novamente. Ctrl+S é um atalho\ncomum, mas pode variar com o idioma. No OneDrive, a gravação automática pode estar disponível;\nconfirme o estado da gravação. Exportar para PDF ou criar outra versão\nEm Ficheiro, procure Exportar, Guardar como ou Transferir uma cópia, conforme a versão. Escolha\nPDF ou o formato pretendido. Confirme a pasta e abra o resultado para verificar. O PDF não\nsubstitui necessariamente o original editável.",
+   "id": "06-ada-ferramentas-escritorio-004",
+   "hash": "c1710702ff6e",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 3,
+   "page_end": 3,
+   "text": "ADA | Base de conhecimento 06 3\n03 | Google Docs, Sheets, Slides e Drive\nCriar ficheiros Google\nEntre em drive.google.com com a sua conta. Escolha + Novo > Documentos Google, Folhas de\ncálculo Google ou Apresentações Google. Também pode abrir docs.google.com,\nsheets.google.com ou slides.google.com e escolher um ficheiro em branco. Editar e guardar\nClique no título para mudar o nome. Escreva ou altere o conteúdo. As alterações são normalmente\nguardadas automaticamente no Drive quando existe ligação à internet. Confirme o estado da\nsincronização antes de fechar. No telemóvel, pode ser necessário tocar no lápis para editar. Duplicar um ficheiro Google\nAbra o documento e escolha Ficheiro > Fazer uma cópia. Dê outro nome e escolha a pasta. Também pode procurar Fazer uma cópia no menu de contexto do Drive. A cópia é independente do\noriginal; as permissões podem ser diferentes.",
+   "id": "06-ada-ferramentas-escritorio-005",
+   "hash": "e8aa78717bf9",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 3,
+   "page_end": 3,
+   "text": "Exportar ou transferir\nAbra o documento > Ficheiro > Transferir. Escolha Microsoft Word (.docx), Excel (.xlsx), PowerPoint\n(.pptx) ou PDF, conforme o tipo de documento. Procure o resultado na pasta Transferências. A\nconversão pode alterar fontes, fórmulas ou disposição; verifique o resultado. Enviar um ficheiro para o Drive\nNo Drive, escolha + Novo > Carregar ficheiro (ou Upload de ficheiro). Selecione o ficheiro no\ndispositivo e aguarde. Carregar não é o mesmo que transferir: carregar envia para a internet;\ntransferir traz para o dispositivo. Histórico de versões\nNos editores Google, procure Ficheiro > Histórico de versões. Pode consultar versões anteriores e,\nse tiver permissão, restaurar uma delas. No Microsoft 365, o histórico está geralmente disponível\npara ficheiros guardados no OneDrive ou SharePoint.",
+   "id": "06-ada-ferramentas-escritorio-006",
+   "hash": "4a8e330ae57a",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 4,
+   "page_end": 4,
+   "text": "ADA | Base de conhecimento 06 4\n04 | Organizar, copiar e eliminar ficheiros\nCriar uma pasta\nNo Explorador do Windows, abra o local desejado e escolha Novo > Pasta, ou use o botão direito\nnuma área vazia. No Drive, escolha + Novo > Nova pasta. Escreva um nome claro, por exemplo,\nDocumentos 2026. Copiar ou duplicar um ficheiro no computador\nSelecione o ficheiro. No Windows, prima Ctrl+C, abra a pasta de destino e prima Ctrl+V. No Mac,\nuse Command+C e Command+V. Para duplicar na mesma pasta, cole e atribua um nome diferente\nse necessário. Copiar mantém o original. Recortar e colar normalmente move o original. Mudar o nome ou mover\nSelecione o ficheiro e procure Mudar o nome ou Renomear no menu. Evite alterar a extensão, como\n.pdf. Para mover, procure Mover para ou use Recortar e Colar no computador. No Drive ou\nOneDrive, verifique se tem permissão para mudar a localização.",
+   "id": "06-ada-ferramentas-escritorio-007",
+   "hash": "8dfe875a7ebd",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 4,
+   "page_end": 4,
+   "text": "Eliminar e recuperar\nSelecione apenas o ficheiro pretendido. Escolha Eliminar, Remover ou Mover para o lixo. Confirme\no nome antes de aceitar. Para recuperar, abra a Reciclagem do Windows, o Lixo do Mac ou o Lixo\ndo Drive/OneDrive, selecione o ficheiro e escolha Restaurar. A recuperação depende do prazo e\ndas permissões. Eliminar definitivamente pode ser irreversível. Atualizar sem perder o original\nAntes de uma alteração importante, faça uma cópia com um nome como Orcamento_2026_v2.xlsx. Abra a cópia e edite. Se pretende substituir um ficheiro carregado, confirme se a plataforma cria\numa nova versão ou outro ficheiro. Não elimine o original antes de verificar a cópia.",
+   "id": "06-ada-ferramentas-escritorio-008",
+   "hash": "16b7f4979f52",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 5,
+   "page_end": 5,
+   "text": "ADA | Base de conhecimento 06 5\n05 | Partilhar, imprimir e enviar documentos\nPartilhar um link\nNo Google Drive ou OneDrive, selecione o ficheiro > Partilhar. Introduza o email da pessoa ou\nescolha Copiar ligação. Defina se pode ver, comentar (quando disponível) ou editar. Prefira acesso\nrestrito a pessoas específicas para documentos privados. Copiar ligação não dá necessariamente\nacesso. Enviar um anexo por email\nAbra Gmail ou Outlook > Escrever ou Novo email. Introduza o destinatário, assunto e mensagem. Toque no clipe, selecione o ficheiro e aguarde o carregamento. Confirme destinatário e anexo antes\nde enviar. Um anexo é normalmente uma cópia; um link pode apontar para um ficheiro atualizado. Imprimir ou guardar como PDF\nAbra o documento > Ficheiro > Imprimir, ou use Ctrl+P no Windows / Command+P no Mac. Escolha\na impressora, páginas e número de cópias. Veja a pré-visualização.",
+   "id": "06-ada-ferramentas-escritorio-009",
+   "hash": "a547f70d065c",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 5,
+   "page_end": 5,
+   "text": "Para guardar como PDF,\nescolha essa opção se disponível na lista de impressoras ou no menu de impressão. Digitalizar um documento\nUse a função de digitalização da aplicação Ficheiros/Notas no iPhone, do Google Drive em\ndispositivos compatíveis ou de uma impressora multifunções. Coloque o papel numa superfície\niluminada, capture todas as páginas, confirme a legibilidade e guarde em PDF. Evite enviar\ndocumentos pessoais a aplicações desconhecidas. Outras ferramentas administrativas\nOutlook/Gmail: email e anexos. Google Calendar/Outlook Calendário: criar compromissos com\ntítulo, data e hora. Google Forms/Microsoft Forms: criar formulários, adicionar perguntas e partilhar\na ligação. LibreOffice Writer, Calc e Impress: alternativas para texto, tabelas e apresentações;\nverifique a compatibilidade ao exportar.",
+   "id": "06-ada-ferramentas-escritorio-010",
+   "hash": "6cc226b6a62f",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 6,
+   "page_end": 6,
+   "text": "ADA | Base de conhecimento 06 6\n06 | Reconhecer ícones sem texto\nOs desenhos abaixo são exemplos genéricos, não reproduções de interfaces oficiais. O mesmo\nsímbolo pode ter funções diferentes conforme a aplicação.\nMais / + Criar novo ficheiro, pasta ou item.\nCaixote do lixo Eliminar ou remover.\nDois retângulos Copiar ou duplicar.\nSeta para baixo Transferir ou exportar uma cópia.\nSeta para cima Carregar ou, em alguns casos, partilhar.\nElos de corrente Inserir ou copiar uma ligação.\nDisquete Guardar alterações.\nLápis Editar ou mudar o nome.\nTrês pontos Abrir mais opções.\nLupa Pesquisar ou ampliar, conforme o contexto.\nImpressora Imprimir.\nPontos ligados Partilhar com outras pessoas.",
+   "id": "06-ada-ferramentas-escritorio-011",
+   "hash": "a4d4871b5715",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 7,
+   "page_end": 7,
+   "text": "ADA | Base de conhecimento 06 7\n07 | Mais símbolos e orientações para o ADA\nOutros símbolos comuns\nEngrenagem: definições. Pasta: abrir ou organizar ficheiros. Clipe: anexar ficheiro. Seta curva para\na esquerda: desfazer. Seta curva para a direita: refazer. Duas setas circulares: atualizar ou\nsincronizar. X: fechar ou cancelar; não significa sempre eliminar. Visto: confirmar ou concluir. Cadeado: segurança ou acesso restrito. Três linhas horizontais: menu. Olho: mostrar ou\npré-visualizar. Seta para fora de um quadrado: abrir externamente, exportar ou partilhar. Como descobrir a função de um botão\nNo computador, coloque o ponteiro do rato sobre o ícone e aguarde a descrição. No telemóvel,\nprocure o menu de opções ou uma legenda; alguns botões mostram uma descrição ao toque\nprolongado, mas outros podem iniciar uma ação.",
+   "id": "06-ada-ferramentas-escritorio-012",
+   "hash": "e18362fbff85",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 7,
+   "page_end": 7,
+   "text": "Não experimente botões de eliminação ou\npagamento sem compreender a função. Atalhos úteis\nWindows: Ctrl+C copiar, Ctrl+V colar, Ctrl+X recortar, Ctrl+Z desfazer, Ctrl+F pesquisar. Mac: use\nCommand em vez de Ctrl nestes atalhos. Em algumas aplicações os atalhos podem variar. Como o ADA deve responder\nPergunte qual o dispositivo e aplicação quando isso mudar os passos. Dê uma instrução de cada\nvez se a pessoa estiver com dificuldade. Descreva o nome e a aparência do botão, sem inventar a\nsua localização. Se houver risco de eliminar, substituir ou partilhar dados, explique a consequência\ne peça confirmação antes de orientar a ação irreversível. Nunca solicite palavras-passe ou códigos\nde autenticação.",
+   "id": "06-ada-ferramentas-escritorio-013",
+   "hash": "0a48c0ab491c",
+   "module_title": "06-ada-ferramentas-escritorio",
+   "category": "Sem categoria"
+  },
+  {
+   "doc": "06-ada-ferramentas-escritorio",
+   "section": "Introdução",
+   "page_start": 7,
+   "page_end": 7,
+   "text": "Referências para consulta e verificação\nMicrosoft Support: https://support.microsoft.com/pt-pt/ | Ajuda Google Drive:\nhttps://support.google.com/drive/?hl=pt | Ajuda Editores Google:\nhttps://support.google.com/docs/?hl=pt | Ajuda Apple: https://support.apple.com/pt-pt | LibreOffice:\nhttps://help.libreoffice.org/ | Este guia é uma síntese didática de procedimentos comuns; os\ncaminhos não foram verificados em tempo real nestes portais.",
+   "id": "06-ada-ferramentas-escritorio-014",
+   "hash": "c5e013359bd0",
+   "module_title": "06-ada-ferramentas-escritorio",
    "category": "Sem categoria"
   },
   {
