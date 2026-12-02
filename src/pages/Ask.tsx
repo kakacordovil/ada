@@ -1,5 +1,6 @@
 import { Eraser, Mic, MicOff, Send, ShieldAlert } from 'lucide-react';
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent } from 'react';
+import { getEmbedderState, subscribeEmbedder } from '../services/embedder';
 import { Link } from 'react-router-dom';
 import { ChatBubble } from '../components/ChatBubble';
 import { CONFIG, LEVELS } from '../config';
@@ -24,6 +25,7 @@ const QUICK_ACTIONS = [
 export default function Ask() {
   const { consent, setConsent, level, setLevel } = usePrefs();
   const { messages, busy, status, searchMode, ask, clear, canUseAi } = useChat();
+  const emb = useSyncExternalStore(subscribeEmbedder, getEmbedderState);
   const [text, setText] = useState('');
   const [listening, setListening] = useState(false);
   const stopListen = useRef<(() => void) | null>(null);
@@ -219,6 +221,11 @@ export default function Ask() {
           <Eraser aria-hidden="true" size={18} /> Limpar conversa
         </button>
       </div>
+
+      <p role="status" className="mt-3 text-sm text-muted">
+        {emb.status === 'loading' && `A preparar a pesquisa avançada… ${emb.progress}% (podes perguntar já; usa-se a pesquisa básica até estar pronta).`}
+        {emb.status === 'error' && 'Não foi possível carregar a pesquisa avançada; a usar a pesquisa básica.'}
+      </p>
 
       {searchMode && (
         <p className="mt-3 text-xs text-muted">

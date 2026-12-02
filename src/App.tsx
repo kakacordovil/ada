@@ -1,10 +1,11 @@
+import { lazy, Suspense } from 'react';
 import { HashRouter, Route, Routes, Link } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { Placeholder } from './pages/Placeholder';
 import About from './pages/About';
-import Ask from './pages/Ask';
+const Ask = lazy(() => import('./pages/Ask'));
 import Home from './pages/Home';
-import Library from './pages/Library';
+const Library = lazy(() => import('./pages/Library'));
 import Privacy from './pages/Privacy';
 
 function NotFound() {
@@ -23,6 +24,7 @@ function NotFound() {
 export default function App() {
   return (
     <HashRouter>
+      <Suspense fallback={<p role="status" className="p-6">A carregar…</p>}>
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
@@ -53,6 +55,7 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
+      </Suspense>
     </HashRouter>
   );
 }

@@ -4,7 +4,8 @@ import { usePrefs } from '../context/Prefs';
 import { cleanUserInput } from '../lib/text';
 import { readJson, remove, writeJson } from '../lib/storage';
 import { askWorker, buildPayload, ChatError } from '../services/chat';
-import { embedQuery } from '../services/embedder';
+import { embedQuery, isEmbedderReady, preloadEmbedder } from '../services/embedder';
+import { embeddingsUsable } from '../services/vector';
 import { loadEmbeddings, loadKnowledge } from '../services/knowledge';
 import { searchKnowledge, toSource } from '../services/search';
 import type { ChatMessage, Chunk, Embeddings } from '../types';
@@ -45,6 +46,8 @@ export function useChat() {
         if (!alive) return;
         data.current = { chunks: k.chunks, embeddings: e };
         setStatus('ready');
+        // Só vale a pena descarregar o modelo se existirem vetores; corre em segundo plano.
+        if (embeddingsUsable(e, k.chunks)) void preloadEmbedder().catch(() => undefined);
       })
       .catch(() => alive && setStatus('error'));
     return () => {
@@ -78,7 +81,12 @@ export function useChat() {
 
       try {
         const result = await searchKnowledge(
-          { chunks: data.current.chunks, embeddings: data.current.embeddings, embed: embedQuery },
+          {
+            chunks: data.current.chunks,
+            embeddings: data.current.embeddings,
+            // Sem modelo pronto, não esperar: pesquisa lexical imediata.
+            embed: isEmbedderReady() ? embedQuery : undefined,
+          },
           searchText,
         );
         setSearchMode(result.mode);
