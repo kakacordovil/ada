@@ -2,7 +2,10 @@
 
 **Tecnologia para todos. Aprendizagem ao teu ritmo.**
 
-Plataforma educativa de código aberto, em português europeu, para ajudar pessoas de qualquer idade a ganhar autonomia digital. A assistente **ADA** responde a perguntas **com base nos materiais da formação** (PDFs), indica as fontes (módulo, secção, página) e diz com honestidade quando não tem informação suficiente.
+Olá! 
+Eu sou a Kaká e este projeto é do ambito de uma formação do IEFP, e tem como formador o  João Antonio Prata.
+
+Esta é uma plataforma educativa de código aberto, em português europeu, para ajudar pessoas de qualquer idade a ganhar autonomia digital. A assistente **ADA** responde a perguntas **com base nos materiais da formação** (PDFs), indica as fontes (módulo, secção, página) e diz com honestidade quando não tem informação suficiente.
 
 Site: https://kakacordovil.github.io/ada/
 
@@ -84,12 +87,6 @@ npm run data:check        # valida ids, páginas, módulos e consistência dos e
 
 `public/data/knowledge.json` contém **o texto extraído dos PDFs** e é público no GitHub Pages (e no repositório). A pasta `documents/` (PDFs originais) está no `.gitignore`. Só publique o texto se tiver autorização dos autores/entidade formadora; caso contrário, mantenha `public/data` fora do repositório e ajuste o fluxo de deploy.
 
-## Publicar no GitHub Pages
-
-1. Criar o repositório `kakacordovil/ada` e fazer push do código para `main`.
-2. *Settings → Pages → Build and deployment → Source: **GitHub Actions***.
-3. O workflow `.github/workflows/deploy.yml` corre typecheck, testes e build e publica `dist/`.
-4. O site usa `base: '/ada/'` e `HashRouter` (URLs do tipo `/ada/#/perguntar`), que funciona no Pages sem regras de servidor. Para outro caminho: `VITE_BASE=/ npm run build`.
 
 ## Ativar as respostas de IA (Cloudflare Worker + Gemini)
 
