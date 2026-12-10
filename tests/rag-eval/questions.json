@@ -144,8 +144,10 @@
       ]
     },
     {
-      "q": "Como exportar um excel?",
-      "expect": []
+      "q": "Como transferir um documento em formato Excel?",
+      "expect": [
+        "06-ada-ferramentas-escritorio-006"
+      ]
     },
     {
       "q": "Como instalar o Windows?",
